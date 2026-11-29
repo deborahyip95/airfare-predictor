@@ -1,65 +1,65 @@
 {
-  "run_timestamp_utc": "2026-11-26 04:00:09",
-  "n_records": 6899,
-  "n_dev_records": 5514,
-  "n_test_records": 1385,
-  "mean_cv_mae_sgd": 219.63,
-  "holdout_mae_sgd": 226.98,
-  "holdout_rmse_sgd": 393.46,
-  "holdout_r2": 0.6583,
-  "holdout_mape_pct": 29.5,
+  "run_timestamp_utc": "2026-11-29 02:53:10",
+  "n_records": 7075,
+  "n_dev_records": 5654,
+  "n_test_records": 1421,
+  "mean_cv_mae_sgd": 238.57,
+  "holdout_mae_sgd": 218.48,
+  "holdout_rmse_sgd": 387.54,
+  "holdout_r2": 0.6889,
+  "holdout_mape_pct": 25.9,
   "bucket_mape": {
     "1-14 days": {
-      "mape_pct": 28.8,
+      "mape_pct": 28.6,
       "n_test_records": 232
     },
     "15-28 days": {
-      "mape_pct": 33.5,
-      "n_test_records": 159
+      "mape_pct": 26.3,
+      "n_test_records": 171
     },
     "29-42 days": {
-      "mape_pct": 33.0,
-      "n_test_records": 230
+      "mape_pct": 27.6,
+      "n_test_records": 239
     },
     "43-56 days": {
-      "mape_pct": 25.9,
+      "mape_pct": 24.5,
       "n_test_records": 204
     },
     "57-70 days": {
-      "mape_pct": 20.9,
+      "mape_pct": 20.8,
       "n_test_records": 112
     },
     "71-84 days": {
-      "mape_pct": 28.6,
-      "n_test_records": 96
+      "mape_pct": 21.6,
+      "n_test_records": 105
     },
     "85-98 days": {
-      "mape_pct": 18.4,
+      "mape_pct": 17.0,
       "n_test_records": 70
     },
     "99-112 days": {
-      "mape_pct": 27.6,
+      "mape_pct": 30.3,
       "n_test_records": 42
     },
     "113-126 days": {
-      "mape_pct": 33.6,
+      "mape_pct": 31.3,
       "n_test_records": 66
     },
     "127-140 days": {
-      "mape_pct": 12.7,
+      "mape_pct": 17.4,
       "n_test_records": 50
     },
     "141-154 days": {
-      "mape_pct": 42.5,
+      "mape_pct": 24.4,
       "n_test_records": 37
     },
     "155-168 days": {
-      "mape_pct": 19.9,
+      "mape_pct": 22.4,
       "n_test_records": 37
     },
     "169-182 days": {
-      "mape_pct": 64.5,
-      "n_test_records": 50
+      "mape_pct": 41.3,
+      "n_test_records": 56
     }
   },
   "buckets_missing_from_holdout": []
