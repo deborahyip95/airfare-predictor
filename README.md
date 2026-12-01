@@ -49,28 +49,28 @@ The engine trains a robust Random Forest machine learning model on fare prices b
 
 ### Random Forest Model Performance and Justification
 <!-- MODEL_METRICS_START -->
-Milestones achieved *(auto-updated by the scheduled pipeline - last run: 2026-11-29 02:53:10 UTC; 5654 records used for training/CV, 1421 held out for the evaluation below, 7075 total)*:
-* **Holdout Mean Absolute Percentage Error (MAPE):** 25.9%
-* **Holdout Variance Explained (R² Score):** 68.9%
-* **Holdout Root Mean Square Error (RMSE):** $387.54
+Milestones achieved *(auto-updated by the scheduled pipeline - last run: 2026-12-01 10:26:49 UTC; 5793 records used for training/CV, 1455 held out for the evaluation below, 7248 total)*:
+* **Holdout Mean Absolute Percentage Error (MAPE):** 28.2%
+* **Holdout Variance Explained (R² Score):** 70.2%
+* **Holdout Root Mean Square Error (RMSE):** $375.25
 
 <details><summary>Holdout MAPE by booking window</summary>
 
 | Booking Window | MAPE | Holdout Records |
 |---|---|---|
-| 1-14 days | 28.6% | 232 |
-| 15-28 days | 26.3% | 171 |
-| 29-42 days | 27.6% | 239 |
-| 43-56 days | 24.5% | 204 |
-| 57-70 days | 20.8% | 112 |
-| 71-84 days | 21.6% | 105 |
-| 85-98 days | 17.0% | 70 |
-| 99-112 days | 30.3% | 42 |
-| 113-126 days | 31.3% | 66 |
-| 127-140 days | 17.4% | 50 |
-| 141-154 days | 24.4% | 37 |
-| 155-168 days | 22.4% | 37 |
-| 169-182 days | 41.3% | 56 |
+| 1-14 days | 29.0% | 242 |
+| 15-28 days | 29.9% | 171 |
+| 29-42 days | 33.8% | 248 |
+| 43-56 days | 25.6% | 204 |
+| 57-70 days | 24.9% | 112 |
+| 71-84 days | 25.3% | 113 |
+| 85-98 days | 18.2% | 70 |
+| 99-112 days | 25.5% | 42 |
+| 113-126 days | 29.8% | 66 |
+| 127-140 days | 13.8% | 50 |
+| 141-154 days | 28.2% | 37 |
+| 155-168 days | 18.9% | 37 |
+| 169-182 days | 45.8% | 63 |
 
 *A bucket with few holdout records is a less reliable estimate of accuracy - not every 14-day window has accumulated enough data yet.*
 </details>
