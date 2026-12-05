@@ -1,64 +1,64 @@
 {
-  "run_timestamp_utc": "2026-12-04 10:58:57",
-  "n_records": 7403,
-  "n_dev_records": 5917,
-  "n_test_records": 1486,
-  "mean_cv_mae_sgd": 232.08,
-  "holdout_mae_sgd": 220.3,
-  "holdout_rmse_sgd": 391.0,
-  "holdout_r2": 0.6776,
-  "holdout_mape_pct": 26.0,
+  "run_timestamp_utc": "2026-12-05 03:23:28",
+  "n_records": 7582,
+  "n_dev_records": 6061,
+  "n_test_records": 1521,
+  "mean_cv_mae_sgd": 220.76,
+  "holdout_mae_sgd": 228.75,
+  "holdout_rmse_sgd": 388.41,
+  "holdout_r2": 0.679,
+  "holdout_mape_pct": 27.7,
   "bucket_mape": {
     "1-14 days": {
-      "mape_pct": 29.0,
+      "mape_pct": 29.3,
       "n_test_records": 242
     },
     "15-28 days": {
-      "mape_pct": 27.3,
-      "n_test_records": 171
+      "mape_pct": 28.5,
+      "n_test_records": 179
     },
     "29-42 days": {
-      "mape_pct": 28.2,
+      "mape_pct": 33.3,
       "n_test_records": 257
     },
     "43-56 days": {
-      "mape_pct": 24.7,
-      "n_test_records": 204
+      "mape_pct": 26.3,
+      "n_test_records": 214
     },
     "57-70 days": {
-      "mape_pct": 18.2,
+      "mape_pct": 19.9,
       "n_test_records": 120
     },
     "71-84 days": {
-      "mape_pct": 22.9,
+      "mape_pct": 26.2,
       "n_test_records": 113
     },
     "85-98 days": {
-      "mape_pct": 15.1,
+      "mape_pct": 16.3,
       "n_test_records": 70
     },
     "99-112 days": {
-      "mape_pct": 29.1,
+      "mape_pct": 23.2,
       "n_test_records": 50
     },
     "113-126 days": {
-      "mape_pct": 31.3,
-      "n_test_records": 66
+      "mape_pct": 32.3,
+      "n_test_records": 75
     },
     "127-140 days": {
-      "mape_pct": 16.7,
+      "mape_pct": 15.0,
       "n_test_records": 50
     },
     "141-154 days": {
-      "mape_pct": 22.0,
+      "mape_pct": 34.6,
       "n_test_records": 43
     },
     "155-168 days": {
-      "mape_pct": 25.6,
-      "n_test_records": 37
+      "mape_pct": 22.6,
+      "n_test_records": 45
     },
     "169-182 days": {
-      "mape_pct": 41.0,
+      "mape_pct": 37.7,
       "n_test_records": 63
     }
   },
