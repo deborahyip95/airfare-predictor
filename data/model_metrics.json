@@ -1,16 +1,16 @@
 {
-  "run_timestamp_utc": "2026-12-05 03:23:28",
-  "n_records": 7582,
-  "n_dev_records": 6061,
-  "n_test_records": 1521,
-  "mean_cv_mae_sgd": 220.76,
-  "holdout_mae_sgd": 228.75,
-  "holdout_rmse_sgd": 388.41,
-  "holdout_r2": 0.679,
-  "holdout_mape_pct": 27.7,
+  "run_timestamp_utc": "2026-12-06 03:01:05",
+  "n_records": 7736,
+  "n_dev_records": 6184,
+  "n_test_records": 1552,
+  "mean_cv_mae_sgd": 238.36,
+  "holdout_mae_sgd": 226.03,
+  "holdout_rmse_sgd": 395.05,
+  "holdout_r2": 0.6651,
+  "holdout_mape_pct": 26.9,
   "bucket_mape": {
     "1-14 days": {
-      "mape_pct": 29.3,
+      "mape_pct": 29.6,
       "n_test_records": 242
     },
     "15-28 days": {
@@ -18,48 +18,48 @@
       "n_test_records": 179
     },
     "29-42 days": {
-      "mape_pct": 33.3,
-      "n_test_records": 257
+      "mape_pct": 29.3,
+      "n_test_records": 266
     },
     "43-56 days": {
-      "mape_pct": 26.3,
-      "n_test_records": 214
+      "mape_pct": 24.8,
+      "n_test_records": 223
     },
     "57-70 days": {
-      "mape_pct": 19.9,
+      "mape_pct": 20.6,
       "n_test_records": 120
     },
     "71-84 days": {
-      "mape_pct": 26.2,
+      "mape_pct": 27.3,
       "n_test_records": 113
     },
     "85-98 days": {
-      "mape_pct": 16.3,
+      "mape_pct": 15.9,
       "n_test_records": 70
     },
     "99-112 days": {
-      "mape_pct": 23.2,
+      "mape_pct": 23.8,
       "n_test_records": 50
     },
     "113-126 days": {
-      "mape_pct": 32.3,
-      "n_test_records": 75
+      "mape_pct": 30.2,
+      "n_test_records": 85
     },
     "127-140 days": {
-      "mape_pct": 15.0,
+      "mape_pct": 17.5,
       "n_test_records": 50
     },
     "141-154 days": {
-      "mape_pct": 34.6,
+      "mape_pct": 22.7,
       "n_test_records": 43
     },
     "155-168 days": {
-      "mape_pct": 22.6,
+      "mape_pct": 24.0,
       "n_test_records": 45
     },
     "169-182 days": {
-      "mape_pct": 37.7,
-      "n_test_records": 63
+      "mape_pct": 42.0,
+      "n_test_records": 66
     }
   },
   "buckets_missing_from_holdout": []
