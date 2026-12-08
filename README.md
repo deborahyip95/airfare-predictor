@@ -49,7 +49,7 @@ The engine trains a robust Random Forest machine learning model on fare prices b
 
 ### Random Forest Model Performance and Justification
 <!-- MODEL_METRICS_START -->
-Milestones achieved *(auto-updated by the scheduled pipeline - last run: 2026-12-07 03:01:17 UTC; 6184 records used for training/CV, 1552 held out for the evaluation below, 7736 total)*:
+Milestones achieved *(auto-updated by the scheduled pipeline - last run: 2026-12-08 07:26:52 UTC; 6184 records used for training/CV, 1552 held out for the evaluation below, 7736 total)*:
 * **Holdout Mean Absolute Percentage Error (MAPE):** 26.9%
 * **Holdout Variance Explained (R² Score):** 66.5%
 * **Holdout Root Mean Square Error (RMSE):** $395.05
